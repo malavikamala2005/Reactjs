@@ -1,0 +1,12 @@
+.heading{
+    color:blue;
+    background-color: green;
+    text-align: center;
+    padding: 20px;
+}
+.button{
+    background-color: purple;
+    color: aqua;
+    padding:10px;
+    border:none;
+}
